@@ -1,5 +1,5 @@
 32bit
-{noformat}
+```yaml
 inc:
     C:\px86\WSDK10\Include\10.0.10240.0\ucrt
     C:\px86\WSDK10\Include\10.0.10240.0\um
@@ -18,10 +18,10 @@ file:
     compiler: cl
     archiver: lib
     linker: link
-{noformat}
+```
 
 64bit
-{noformat}
+```yaml
 inc:
     C:\px86\WSDK10\Include\10.0.10240.0\ucrt
     C:\px86\WSDK10\Include\10.0.10240.0\um
@@ -41,11 +41,11 @@ file:
     compiler: cl
     archiver: lib
     linker: link
-{noformat}
+```
 
 
 csharp
-{noformat}
+```yaml
 env:
   - name: PATH
     mode: prepend
@@ -54,5 +54,5 @@ file:
   - type: cs
     compiler: csc
     linker: csc
-{noformat}
+```
 
