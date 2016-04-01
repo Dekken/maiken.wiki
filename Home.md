@@ -44,7 +44,7 @@ file:
 ```
 
 
-MS csharp
+MSVC#
 ```yaml
 env:
   - name: PATH
