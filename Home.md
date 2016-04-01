@@ -1,4 +1,4 @@
-MSVC 32bit
+MSVC 32bit settings.yaml
 ```yaml
 inc:
     C:\px86\WSDK10\Include\10.0.10240.0\ucrt
@@ -20,7 +20,7 @@ file:
     linker: link
 ```
 
-MSVC 64bit
+MSVC 64bit settings.yaml
 ```yaml
 inc:
     C:\px86\WSDK10\Include\10.0.10240.0\ucrt
@@ -44,7 +44,7 @@ file:
 ```
 
 
-MSVC#
+MSVC# settings.yaml
 ```yaml
 env:
   - name: PATH
