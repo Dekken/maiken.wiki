@@ -14,7 +14,7 @@ env:
     mode: prepend
     value: C:\px86\VSC15U1\VC\bin
 file:
-  - type: cpp:c
+  - type: cpp:cxx:cc:c
     compiler: cl
     archiver: lib
     linker: link
@@ -37,7 +37,7 @@ env:
     mode: prepend
     value: C:\px86\VSC15U1\VC\bin\amd64
 file:
-  - type: cpp:c
+  - type: cpp:cxx:cc:c
     compiler: cl
     archiver: lib
     linker: link
