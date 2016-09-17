@@ -1,18 +1,20 @@
+NB. If paths contain spaces, surroud with quotes " "
+
 MSVC 32bit settings.yaml
 ```yaml
 inc:
-    C:\px86\WSDK10\Include\10.0.10240.0\ucrt
-    C:\px86\WSDK10\Include\10.0.10240.0\um
-    C:\px86\WSDK10\Include\10.0.10240.0\shared
-    C:\px86\VSC15U1\VC\include 
+    C:/px86/WSDK10/Include/10.0.10240.0/ucrt
+    C:/px86/WSDK10/Include/10.0.10240.0/um
+    C:/px86/WSDK10/Include/10.0.10240.0/shared
+    C:/px86/VSC15U1/VC/include 
 path:
-    C:\px86\WSDK10\Lib\10.0.10240.0\um\x86
-    C:\px86\WSDK10\Lib\10.0.10240.0\ucrt\x86
-    C:\px86\VSC15U1\VC\lib
+    C:/px86/WSDK10/Lib/10.0.10240.0/um/x86
+    C:/px86/WSDK10/Lib/10.0.10240.0/ucrt/x86
+    C:/px86/VSC15U1/VC/lib
 env:
   - name: PATH
     mode: prepend
-    value: C:\px86\VSC15U1\VC\bin
+    value: C:/px86/VSC15U1/VC/bin
 file:
   - type: cpp:cxx:cc:c
     compiler: cl
@@ -23,19 +25,19 @@ file:
 MSVC 64bit settings.yaml
 ```yaml
 inc:
-    C:\px86\WSDK10\Include\10.0.10240.0\ucrt
-    C:\px86\WSDK10\Include\10.0.10240.0\um
-    C:\px86\WSDK10\Include\10.0.10240.0\shared
-    C:\px86\VSC15U1\VC\include 
+    C:/px86/WSDK10/Include/10.0.10240.0/ucrt
+    C:/px86/WSDK10/Include/10.0.10240.0/um
+    C:/px86/WSDK10/Include/10.0.10240.0/shared
+    C:/px86/VSC15U1/VC/include 
 path:
-    C:\px86\WSDK10\Lib\10.0.10240.0\um\x64
-    C:\px86\WSDK10\Lib\10.0.10240.0\ucrt\x64
-    C:\px86\VSC15U1\VC\lib\amd64
+    C:/px86/WSDK10/Lib/10.0.10240.0/um/x64
+    C:/px86/WSDK10/Lib/10.0.10240.0/ucrt/x64
+    C:/px86/VSC15U1/VC/lib/amd64
 
 env:
   - name: PATH
     mode: prepend
-    value: C:\px86\VSC15U1\VC\bin\amd64
+    value: C:/px86/VSC15U1/VC/bin/amd64
 file:
   - type: cpp:cxx:cc:c
     compiler: cl
@@ -49,7 +51,7 @@ MSVC# settings.yaml
 env:
   - name: PATH
     mode: prepend
-    value: C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+    value: C:/Windows/Microsoft.NET/Framework64/v4.0.30319
 file:
   - type: cs
     compiler: csc
