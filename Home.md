@@ -1,4 +1,4 @@
-NB. If paths contain spaces, surroud with backslash \
+NB. If inc/path contain space, escape with backslash \
 
 MSVC 17 64bit / WIN10SDK settings.yaml
 
