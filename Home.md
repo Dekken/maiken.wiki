@@ -16,7 +16,7 @@ path:
 env:
   - name: PATH
     mode: prepend
-    value: C:/px86/VSC17RC1/bin/HostX64/x64;C:/x86/Conan
+    value: C:/px86/VSC17RC1/bin/HostX64/x64
 file:
   - type: cpp:cxx:cc:c
     compiler: cl
