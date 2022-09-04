@@ -1,5 +1,31 @@
 NB. If inc/path contain space, escape with backslash \
 
+Latest MSVC / WIN10SDK settings.yaml
+
+```yaml
+inc:
+  C:/x86/wsdk_10/Include/10.0.19041.0/ucrt
+  C:/x86/wsdk_10/Include/10.0.19041.0/um
+  C:/x86/wsdk_10/Include/10.0.19041.0/shared
+  C:/x86/msvc/VC/Tools/MSVC/14.28.29910/include
+
+path:
+  C:/x86/wsdk_10/Lib/10.0.19041.0/um/x64
+  C:/x86/wsdk_10/Lib/10.0.19041.0/ucrt/x64
+  C:/x86/msvc/VC/Tools/MSVC/14.28.29910/lib/x64
+
+env:
+- name: PATH
+  mode: prepend
+  value: C:\x86\msvc\VC\Tools\MSVC\14.28.29910\bin\HostX64\x64
+
+file:
+- type: cpp:cxx:cc:c
+  archiver: lib
+  compiler: cl -std:c++17 -EHsc
+  linker: link
+```
+
 MSVC 17 64bit / WIN10SDK settings.yaml
 
 ```yaml
